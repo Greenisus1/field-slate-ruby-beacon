@@ -13,3 +13,12 @@ npm install
 npm run dev
 ```
 now you should have the thing installed and working so you can view it using localhost:8080 or IP:8080 . it should work pretty good
+
+### To play it on the 16x2 LCD
+```
+cd ~/field-slate-ruby-beacon
+git pull
+pip3 install --break-system-packages RPLCD
+python3 lcd_drive.py
+```
+S left, D right, W faster, Q quit. The cone sits on the top row, then drops. Move off that spot before it lands.
