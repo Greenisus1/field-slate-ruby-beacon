@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Syne:wght@700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #12141c;
+  --color-surface: #1b1e28;
+  --color-road: #232734;
+  --color-fg: #f4efe4;
+  --color-muted: #a39e92;
+  --color-lane: #f0b429;
+  --color-cone: #ff5a1f;
+  --color-face: #5eead4;
+  --color-danger: #ff5d6c;
+  --color-border: #2e3342;
+  --font-sans: "Syne", "Avenir Next", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius: 1rem;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}

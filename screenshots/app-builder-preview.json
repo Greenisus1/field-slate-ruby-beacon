@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Blink Drive",
+      "hasCanvas": true,
+      "bodyTextLen": 165,
+      "bodyTextHash": "b21c36b8397c5878eab6404403280128c820fa21d35454ddd2eab67caa249fc4",
+      "bodyTextPrefix": "NIGHT SHIFT Blink Drive 0 best 0 SPEED 0 SOUND ON (-.-)/ Dodge t",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Blink Drive",
+      "hasCanvas": true,
+      "bodyTextLen": 186,
+      "bodyTextHash": "00f0a8ae93f66e03a75e89cb2ce1c0d4dd1ca3af15f342047fb21056f1c6cccb",
+      "bodyTextPrefix": "NIGHT SHIFT Blink Drive 0 best 0 SPEED 0 SOUND ON S LEFT D RIGHT",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
